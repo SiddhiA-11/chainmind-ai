@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "badge_id": "MGR-2026-GLB-047",
+      "password": "0ead2060b65992dca4769af601a1b3a35ef38cfad2c2c465bb160ea764157c5d",
+      "full_name": "Arjun Kumar",
+      "email": "arjun.kumar@cbic.gov.in",
+      "rank": "Logistics Planner",
+      "port": "Nhava Sheva Port, Mumbai",
+      "country": "India",
+      "department": "Global Supply Chain Control Tower",
+      "years_exp": 8,
+      "personal_phone": "9876543210",
+      "security_question": "What was the name of your first posting station?",
+      "security_answer": "d209bcc17778fd19fd2bc0c99a3868bf011da5162d3a75037a605768ebc276e2"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "6404.11.90": {
+    "description": "Athletic footwear, outer sole rubber/plastics, uppers textile",
+    "brands": {
+      "Nike Air Max 270": { "min": 130, "max": 180, "avg": 150 },
+      "Nike Air Force 1": { "min": 90, "max": 130, "avg": 110 },
+      "Adidas Ultraboost": { "min": 120, "max": 200, "avg": 160 },
+      "Generic Athletic": { "min": 8, "max": 25, "avg": 15 }
+    },
+    "typical_range": { "min": 8, "max": 200 },
+    "fraud_threshold_pct": 50
+  },
+  "6109.10.00": {
+    "description": "T-shirts and singlets of cotton, knitted",
+    "brands": {
+      "Generic Cotton Tee": { "min": 2.5, "max": 8, "avg": 4.5 },
+      "Premium Cotton Tee": { "min": 6, "max": 15, "avg": 9 }
+    },
+    "typical_range": { "min": 2.5, "max": 15 },
+    "fraud_threshold_pct": 50
+  },
+  "8429.52.00": {
+    "description": "Hydraulic excavators, self-propelled",
+    "brands": {
+      "CAT 320 GC": { "min": 150000, "max": 220000, "avg": 185000 },
+      "Komatsu PC210": { "min": 140000, "max": 200000, "avg": 170000 }
+    },
+    "typical_range": { "min": 100000, "max": 300000 },
+    "fraud_threshold_pct": 40
+  },
+  "3004.20.00": {
+    "description": "Medicaments containing antibiotics, packaged for retail sale",
+    "brands": {
+      "Azithromycin 500mg": { "min": 0.35, "max": 0.65, "avg": 0.45 },
+      "Metformin 500mg": { "min": 0.05, "max": 0.15, "avg": 0.09 },
+      "Paracetamol 500mg": { "min": 0.02, "max": 0.06, "avg": 0.035 }
+    },
+    "typical_range": { "min": 0.02, "max": 2.0 },
+    "fraud_threshold_pct": 60
+  },
+  "8518.30.00": {
+    "description": "Headphones and earphones, whether or not combined with microphone",
+    "brands": {
+      "Premium ANC Earbuds": { "min": 20, "max": 80, "avg": 40 },
+      "Budget Earbuds": { "min": 3, "max": 15, "avg": 8 }
+    },
+    "typical_range": { "min": 3, "max": 80 },
+    "fraud_threshold_pct": 50
+  },
+  "8537.20.91": {
+    "description": "Boards, panels for electric control >1000V",
+    "brands": {
+      "Siemens 33kV Switchgear": { "min": 35000, "max": 55000, "avg": 42000 }
+    },
+    "typical_range": { "min": 20000, "max": 80000 },
+    "fraud_threshold_pct": 40
+  },
+  "8525.80.30": {
+    "description": "Camera modules for smartphones",
+    "brands": {
+      "108MP OIS Module": { "min": 15, "max": 28, "avg": 20 },
+      "Standard Camera Module": { "min": 5, "max": 15, "avg": 9 }
+    },
+    "typical_range": { "min": 5, "max": 35 },
+    "fraud_threshold_pct": 50
+  }
+}

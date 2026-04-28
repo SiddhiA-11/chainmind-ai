@@ -1,0 +1,91 @@
+{
+  "exporters": [
+    {
+      "name": "XYZ Traders Ltd",
+      "aliases": ["XYZ Traders", "XYZ Trading Co", "XYZ Trade Ltd"],
+      "country": "China",
+      "risk_score": 78,
+      "risk_level": "HIGH",
+      "flags": ["Previously flagged 2022", "Quantity mismatch history", "Price undervaluation pattern"],
+      "registered": false,
+      "sanctions": false,
+      "verified": false
+    },
+    {
+      "name": "Shenzhen Brightlink Electronics Co., Ltd.",
+      "aliases": ["Brightlink Electronics", "Brightlink Co"],
+      "country": "China",
+      "risk_score": 12,
+      "risk_level": "LOW",
+      "flags": [],
+      "registered": true,
+      "sanctions": false,
+      "verified": true
+    },
+    {
+      "name": "Tiruppur Garments Export Pvt. Ltd.",
+      "aliases": ["Tiruppur Garments", "TGE Pvt Ltd"],
+      "country": "India",
+      "risk_score": 8,
+      "risk_level": "LOW",
+      "flags": [],
+      "registered": true,
+      "sanctions": false,
+      "verified": true
+    },
+    {
+      "name": "Gulf Construction Equipment LLC",
+      "aliases": ["Gulf Construction", "GCE LLC"],
+      "country": "UAE",
+      "risk_score": 22,
+      "risk_level": "LOW",
+      "flags": ["Third-party intermediary"],
+      "registered": true,
+      "sanctions": false,
+      "verified": true
+    },
+    {
+      "name": "Cipla Limited",
+      "aliases": ["Cipla", "Cipla Ltd"],
+      "country": "India",
+      "risk_score": 5,
+      "risk_level": "LOW",
+      "flags": [],
+      "registered": true,
+      "sanctions": false,
+      "verified": true
+    },
+    {
+      "name": "Siemens AG",
+      "aliases": ["Siemens", "Siemens Industrial"],
+      "country": "Germany",
+      "risk_score": 3,
+      "risk_level": "LOW",
+      "flags": [],
+      "registered": true,
+      "sanctions": false,
+      "verified": true
+    },
+    {
+      "name": "LG Innotek Co., Ltd.",
+      "aliases": ["LG Innotek", "LGI"],
+      "country": "South Korea",
+      "risk_score": 7,
+      "risk_level": "LOW",
+      "flags": [],
+      "registered": true,
+      "sanctions": false,
+      "verified": true
+    }
+  ],
+  "sanctioned_entities": [
+    "Dragon Shadow Trading Co",
+    "Pacific Phantom Logistics",
+    "Golden Gate Intermediaries LLC"
+  ],
+  "known_fraud_routes": [
+    { "from": "China", "via": "USA", "to": "India", "pattern": "Transshipment fraud" },
+    { "from": "China", "via": "Vietnam", "to": "EU", "pattern": "Origin mislabeling" },
+    { "from": "India", "via": "UAE", "to": "Pakistan", "pattern": "Re-export fraud" }
+  ]
+}

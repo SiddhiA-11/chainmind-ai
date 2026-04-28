@@ -1,0 +1,76 @@
+{
+  "features": [
+    "price_ratio",
+    "qty_variance",
+    "origin_match",
+    "text_similarity",
+    "date_delta_valid",
+    "doc_count",
+    "exporter_risk",
+    "hs_code_match",
+    "signature_present",
+    "seal_present",
+    "price_consistency",
+    "port_origin_match"
+  ],
+  "feature_descriptions": {
+    "price_ratio": "Ratio of declared unit price to market average. <0.5 = severe undervaluation (duty evasion).",
+    "qty_variance": "Packing list qty / invoice qty. Should be ~1.0. >1.4 = quantity concealment.",
+    "origin_match": "Port of loading country matches declared country of origin. 0=mismatch = transshipment fraud.",
+    "text_similarity": "TF-IDF cosine similarity of product descriptions across all documents. <0.6 = inconsistency.",
+    "date_delta_valid": "Invoice date < B/L date. 0=invalid date sequence = document manipulation.",
+    "doc_count": "Documents submitted. <3 for complex shipments = missing documentation.",
+    "exporter_risk": "Historical exporter risk score 0-100 from blacklist/flag database.",
+    "hs_code_match": "HS tariff code consistent across Invoice, Packing List, COO. 0=mismatch.",
+    "signature_present": "Authorized signatory present across all submitted documents.",
+    "seal_present": "Official customs/chamber of commerce seal detected and valid.",
+    "price_consistency": "Price matches across invoice, LC, and other financial instruments.",
+    "port_origin_match": "Physical loading port country matches declared country of manufacture."
+  },
+  "feature_importances_rf": {
+    "price_ratio": 0.069411,
+    "qty_variance": 0.036687,
+    "origin_match": 0.016524,
+    "text_similarity": 0.086196,
+    "date_delta_valid": 0.000254,
+    "doc_count": 0.12751,
+    "exporter_risk": 0.344327,
+    "hs_code_match": 0.00382,
+    "signature_present": 0.001354,
+    "seal_present": 0.002726,
+    "price_consistency": 0.300521,
+    "port_origin_match": 0.01067
+  },
+  "feature_importances_gb": {
+    "price_ratio": 0.0,
+    "qty_variance": 0.044807,
+    "origin_match": 0.0,
+    "text_similarity": 0.0,
+    "date_delta_valid": 0.0,
+    "doc_count": 0.0,
+    "exporter_risk": 0.955193,
+    "hs_code_match": 0.0,
+    "signature_present": 0.0,
+    "seal_present": 0.0,
+    "price_consistency": 0.0,
+    "port_origin_match": 0.0
+  },
+  "rf_auc": 1.0,
+  "gb_auc": 1.0,
+  "training_samples": 960,
+  "confusion_matrix": [
+    [
+      120,
+      0
+    ],
+    [
+      0,
+      120
+    ]
+  ],
+  "models": [
+    "IsolationForest",
+    "RandomForest",
+    "GradientBoosting"
+  ]
+}
